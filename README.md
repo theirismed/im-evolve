@@ -58,3 +58,4 @@ Workflow files:
 
 | Cycle | Mode | Commit | Notes |
 |-------|------|--------|-------|
+| 1 | simulated | 1cf6eee | deterministic local evolution run |
